@@ -1,0 +1,17 @@
+# --- Force I2C Bus 1 ---
+INS_EXT_BUS 1
+BARO_EXT_BUS 1
+
+# --- IMU (MPU6050) Specific Fix ---
+# 4096 is the bitmask for MPU6050 in many ArduPilot Linux builds
+INS_PROBE_MASK 4096
+INS_ENABLE_MASK 1
+INS_USE 1
+
+# --- Barometer (BMP280) Specific Fix ---
+# 2 is often the bitmask for BMP280 on I2C
+BARO_PROBE_EXT 2
+BARO_PRIMARY 0
+
+# --- System Overrides ---
+BRD_TYPE 1000
